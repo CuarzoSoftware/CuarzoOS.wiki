@@ -8,7 +8,8 @@ All you have to do is include the framework's path to your Qt project:<br>
 
 **IMPORTANT!**
 
-If you want to develop a graphical application, there are two main classes you must to use:
+If you want to develop a graphical application, you can still use almost all Qt default classes.<br>
+There are only two from our framework you **MUST** use:
 * [CApplication](CApplication) (_instead of QApplication_)
 * [CWindow](CWindow) (_instead of QMainWindow_)
 
