@@ -1,7 +1,7 @@
 
 - **[Files Structure](structures)**
 - **[System Applications](apps)**
-- **[Framework](fram)**
+- **[Framework](CuarzoOS-Framework)**
   - [CApplication](CApp)
 
 
