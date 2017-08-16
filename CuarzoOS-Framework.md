@@ -1,0 +1,1 @@
+We created a list of useful classes for Qt, to let applications take advange of all cool features CuarzoOS comes with.
