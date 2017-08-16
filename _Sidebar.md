@@ -1,3 +1,0 @@
-+njnkjnkjnk
-+njnkjnkjnkassa
-+njnkjnkjnk
