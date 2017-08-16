@@ -1,4 +1,16 @@
-We created a list of useful classes for Qt, to let applications take advange of all cool features CuarzoOS, such as MacOS style blur backgrounds, external topbar, dock, etc.<br>
+We created a list of useful classes for Qt, to let applications take advange of all cool features CuarzoOS, such as MacOS style blur backgrounds, external topbar, dock, etc.
 All you have to do is include the framework's path to your Qt project:<br><br>
-**In the .pro file:**<br>
+**In the .pro file:**
+
 `INCLUDE += $PWD/path/to/CFramework`
+
+
+**IMPORTANT!**
+
+If you want to develop a graphical application, there are two main classes you must to use:
+* [CApplication](CApplication) (_instead of QApplication_)
+* [CWindow](CWindow) (_instead of QMainWindow_)
+
+Otherwise the application will not work properly.<br>
+
+The reason is because [CApplication](CApplication) takes care of the IPC with the system applications such as the window manager, and [CWindow](CWindow) is used to let [Crystals](Crystals) identify a wayland surface.
