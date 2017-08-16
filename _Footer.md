@@ -1,1 +1,0 @@
-<center>Cuarzo Software ® - 2017 Eduardo Hopperdietzel</center>
